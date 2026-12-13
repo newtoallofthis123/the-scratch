@@ -1,0 +1,24 @@
+# Local prototypes and planning notes
+/preview/
+/PROPOSAL.md
+/check.html
+/stage.html
+/city.jpg
+/sound.js
+/verify.cjs
+
+# Browser test output and capture sources
+/test.html
+/tests/play.js
+/tests/view.jpg
+/.local-media/
+*.mov
+*.mp4
+*.webm
+
+# Local tooling
+.DS_Store
+.env
+.env.*
+node_modules/
+*.log
